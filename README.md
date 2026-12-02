@@ -42,8 +42,10 @@ All rules are written in English so agents parse them consistently.
 | general | [logging](rules/general/logging.md) | Levels, structured records, correlation, sensitive data, errors, boundaries, operations |
 | api | [design](rules/api/design.md) | Contracts, compatibility, request and response shape, pagination, idempotency, limits, async delivery |
 | api | [errors](rules/api/errors.md) | Outcome layers, status selection, error envelopes, public codes, validation, retry and replay |
+| database | [queries](rules/database/queries.md) | Parameterized construction, bounded and set-based access, N+1, indexes and plans, transactions and retries, tenant isolation, connections and timeouts |
+| database | [migrations](rules/database/migrations.md) | Append-only versioned history, N-1 and rollback-window compatibility, engine-aware lock safety, concurrent-safe backfills, atomic ledger updates, recovery |
 
-Planned domains — `security/`, `testing/`, and `database/` exist as placeholders; their rules are not written yet.
+Planned domains — `security/` and `testing/` exist as placeholders; their rules are not written yet. `database/` contains `queries` and `migrations`.
 
 ## How rules are written
 
@@ -61,7 +63,7 @@ rules/
 ├── api/               # design, errors
 ├── security/          # input-validation (planned)
 ├── testing/           # test-strategy, test-structure (planned)
-└── database/          # queries, migrations (planned)
+└── database/          # queries, migrations
 ```
 
 ## Contributing
