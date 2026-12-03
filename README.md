@@ -44,8 +44,12 @@ All rules are written in English so agents parse them consistently.
 | api | [errors](rules/api/errors.md) | Outcome layers, status selection, error envelopes, public codes, validation, retry and replay |
 | database | [queries](rules/database/queries.md) | Parameterized construction, bounded and set-based access, N+1, indexes and plans, transactions and retries, tenant isolation, connections and timeouts |
 | database | [migrations](rules/database/migrations.md) | Append-only versioned history, N-1 and rollback-window compatibility, engine-aware lock safety, concurrent-safe backfills, atomic ledger updates, recovery |
+| security | [input-validation](rules/security/input-validation.md) | Trust boundaries, closed-world schemas, canonicalization, bounds, semantic checks, server-authoritative fields, uploads, dangerous sinks, failure behavior |
+| security | [secrets](rules/security/secrets.md) | Secret classification and scope, source control, storage and access, exposure surfaces, lifecycle and rotation, CI/CD, leak response |
+| testing | [test-strategy](rules/testing/test-strategy.md) | Risk-based selection, level choice, determinism, isolation, doubles, failure diagnosis, coverage, flakiness, environment fidelity |
+| testing | [test-structure](rules/testing/test-structure.md) | Layout and discovery, file and suite structure, test-name composition, Arrange–Act–Assert, builders and test data, fixtures and lifecycle, parameterization, helpers and assertions |
 
-Planned domains — `security/` and `testing/` exist as placeholders; their rules are not written yet. `database/` contains `queries` and `migrations`.
+`testing/` contains `test-strategy` and `test-structure`. The catalog lists the rules written so far.
 
 ## How rules are written
 
@@ -61,8 +65,8 @@ rules/
 ├── README.md          # rule metadata schema
 ├── general/           # code-style, code-quality, naming, error-handling, logging
 ├── api/               # design, errors
-├── security/          # input-validation (planned)
-├── testing/           # test-strategy, test-structure (planned)
+├── security/          # input-validation, secrets
+├── testing/           # test-strategy, test-structure
 └── database/          # queries, migrations
 ```
 
